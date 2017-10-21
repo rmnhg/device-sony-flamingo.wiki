@@ -1,4 +1,4 @@
-Future features (perhaps)
+Some of my goals for the ROM
 ======
 - [ ] Sony Camera App
 - [ ] Prebuilt Google suite
