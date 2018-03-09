@@ -8,4 +8,4 @@ Issues
 - [ ] Notification LED works but after a notification is cleaned, LED doesn't stop flashing.
 - [ ] Compass
 - [x] ~~NFC~~ Now works ok 😁
-- [X] ~~Tethering (hotspot only working with no SIM)~~ Kernel problem (NETFILTER was not enabled) now it is working fine
+- [X] ~~Tethering (hotspot only working with no SIM)~~ It was a kernel problem (NETFILTER was not enabled). Now it is working fine.
