@@ -13,16 +13,16 @@ Issues
 
 Current Roadmap
 ===============
-- [] Fix random music stops due to buffer write error, found when dealing with apps like Spotify, SoundCloud, or loading local songs using the stock music app and the Sony Music App. It looks like it is a library problem, as when I remove almost all libs from yukon-flamingo under updateMiscTA it seems to work properly.
-- [] Check double audio when changing ringer volume bug.
-- [] Fix compass using Huashan implamentation with Sony DASH repo.
-- [] Fix macaddrsetup binary using specific address for WLAN and Bluetooth on flamingo, found looking at updateMiscTA and replace this old binary.
-- [] Fix text relocations, and if not done with music bug, remove all unnecessary libraries.
-- [] Try to fix my WiFi bug, that sometimes stops finding networks. It may be a personal problem just related with my phone, but I am not fully sure. Try to merge WCNSS driver updates on top of kernel.
-- [] Check FM bug and try to fix it. It stops demodulating stations after the WiFi bug, which may also be related just with my phone and perhaps realted with the same problem of WiFi.
-- [] Try to finally fix the RIL firmware install during ROM flash on recovery. Perhaps doing it like Tulip device may work. I need to work with testers.
-- [] Check Magisk bug after updating the ROM. If Magisk was installed and ROM is updated without cleaning system partition, it will try to install to the ROM update, but it will make the phone not boot unless boot image is flashed again.
-- [] Check with more 3G variant's testers if they have specific problems which I did not see.
-- [] Set SELinux to Enforcing if everything starts to be OK.
-- [] Merge latests security updates.
-- [] Start working on Android 8.0+ and Project Treble.
+- [ ] Fix random music stops due to buffer write error, found when dealing with apps like Spotify, SoundCloud, or loading local songs using the stock music app and the Sony Music App. It looks like it is a library problem, as when I remove almost all libs from yukon-flamingo under updateMiscTA it seems to work properly.
+- [ ] Check double audio when changing ringer volume bug.
+- [ ] Fix compass using Huashan implamentation with Sony DASH repo.
+- [ ] Fix macaddrsetup binary using specific address for WLAN and Bluetooth on flamingo, found looking at updateMiscTA and replace this old binary.
+- [ ] Fix text relocations, and if not done with music bug, remove all unnecessary libraries.
+- [ ] Try to fix my WiFi bug, that sometimes stops finding networks. It may be a personal problem just related with my phone, but I am not fully sure. Try to merge WCNSS driver updates on top of kernel.
+- [ ] Check FM bug and try to fix it. It stops demodulating stations after the WiFi bug, which may also be related just with my phone and perhaps realted with the same problem of WiFi.
+- [ ] Try to finally fix the RIL firmware install during ROM flash on recovery. Perhaps doing it like Tulip device may work. I need to work with testers.
+- [ ] Check Magisk bug after updating the ROM. If Magisk was installed and ROM is updated without cleaning system partition, it will try to install to the ROM update, but it will make the phone not boot unless boot image is flashed again.
+- [ ] Check with more 3G variant's testers if they have specific problems which I did not see.
+- [ ] Set SELinux to Enforcing if everything starts to be OK.
+- [ ] Merge latests security updates.
+- [ ] Start working on Android 8.0+ and Project Treble.
