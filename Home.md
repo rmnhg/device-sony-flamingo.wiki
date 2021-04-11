@@ -18,6 +18,7 @@ Current Roadmap
 - [ ] Fix compass using Huashan implamentation with Sony DASH repo.
 - [ ] Fix macaddrsetup binary using specific address for WLAN and Bluetooth on flamingo, found looking at updateMiscTA and replace this old binary.
 - [ ] Fix text relocations, and if not done with music bug, remove all unnecessary libraries.
+- [ ] Try to merge again the custom boot init in C++ replacing the current script we use.
 - [ ] Try to fix my WiFi bug, that sometimes stops finding networks. It may be a personal problem just related with my phone, but I am not fully sure. Try to merge WCNSS driver updates on top of kernel.
 - [ ] Check FM bug and try to fix it. It stops demodulating stations after the WiFi bug, which may also be related just with my phone and perhaps realted with the same problem of WiFi.
 - [ ] Try to finally fix the RIL firmware install during ROM flash on recovery. Perhaps doing it like Tulip device may work. I need to work with testers.
